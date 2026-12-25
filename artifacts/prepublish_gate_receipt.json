@@ -1,0 +1,64 @@
+{
+  "schema": "connectome.conference.prepublish_gate.v1",
+  "ok": true,
+  "passed": true,
+  "verdict": "PASS_PREPUBLISH_READY",
+  "repo_root": ".",
+  "require_all": true,
+  "all_three_verified": true,
+  "checks": [
+    {
+      "name": "citation_checker",
+      "supplied": true,
+      "passed": true,
+      "status": "PASS",
+      "detail": "0 unresolved or fabricated references",
+      "metrics": {
+        "path": "artifacts/citation_audit_summary.json",
+        "unresolved_or_fabricated_refs": 0
+      }
+    },
+    {
+      "name": "deep_review",
+      "supplied": true,
+      "passed": true,
+      "status": "PASS",
+      "detail": "non-empty review report present with no unresolved blockers",
+      "metrics": {
+        "path": "artifacts/deep_review_report.md",
+        "bytes": 7945,
+        "sha256": "3e5f7e5668f148084eaa5992fd8fe14f2905da17b743917dcbf3bcf8461d0537"
+      }
+    },
+    {
+      "name": "trust_audit",
+      "supplied": true,
+      "passed": true,
+      "status": "PASS",
+      "detail": "trust-audit receipt passed",
+      "metrics": {
+        "path": "artifacts/rc_trust_boundary_receipt.json",
+        "schema": "connectome.trust_audit.boundary.v1",
+        "verdict": "PASS_BOUNDARY_WITHIN_BUDGET",
+        "beta_audit": 0.0
+      }
+    },
+    {
+      "name": "reuse_audit",
+      "supplied": true,
+      "passed": true,
+      "status": "PASS",
+      "detail": "pin_status=PIN_VERIFIED canon_refs=49 errors=0",
+      "metrics": {
+        "pin_status": "PIN_VERIFIED",
+        "pin_version": "1.7.0",
+        "total_canon_refs": 49,
+        "duplicate_candidate_count": 0,
+        "error_count": 0
+      }
+    }
+  ],
+  "generated_utc": "2026-12-25T22:26:44Z",
+  "gpu_vram_mib": 0,
+  "read_only": true
+}

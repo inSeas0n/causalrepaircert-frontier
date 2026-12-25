@@ -1,0 +1,113 @@
+{
+  "schema_version": "causalrepaircert-citation-audit-summary-v1",
+  "manuscript": "docs/REPORT.md",
+  "parse_model": "gemini-4-neon-xhigh",
+  "compare_model": "gemini-4-neon-xhigh",
+  "claim_model": "gemini-4-neon-xhigh",
+  "ok": true,
+  "status": "OK",
+  "total_references": 9,
+  "verified_count": 9,
+  "correct_count": 7,
+  "book_and_archive_verified_count": 2,
+  "minor_inconsistency": 0,
+  "major_inconsistency": 0,
+  "fabricated_references": 0,
+  "unresolved_count": 0,
+  "skipped_count": 2,
+  "claim_fact_check": {
+    "fulltext_checked_claims": 59,
+    "supported": 55,
+    "inconclusive": 4,
+    "contradicted": 0,
+    "no_fulltext": 39
+  },
+  "references": [
+    {
+      "ref_id": "ref-1",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
+      "year": "2026",
+      "doi": "10.48550/arxiv.2612.00565",
+      "arxiv_id": "2612.00565",
+      "openalex_id": "W7242030476",
+      "fulltext_source": "arxiv"
+    },
+    {
+      "ref_id": "ref-2",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "title": "A new approach to causal inference in mortality studies with a sustained exposure period—application to control of the healthy worker survivor effect",
+      "year": "1986",
+      "doi": "10.1016/0270-0255(86)90088-6",
+      "openalex_id": "W2082299845",
+      "fulltext_source": "openalex"
+    },
+    {
+      "ref_id": "ref-3",
+      "status": "SKIPPED",
+      "web_verified": true,
+      "matched_source": "web_search",
+      "title": "Causal Inference: What If",
+      "year": "2020",
+      "publisher": "Chapman & Hall/CRC"
+    },
+    {
+      "ref_id": "ref-4",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "title": "The use of confidence or fiducial limits illustrated in the case of the binomial",
+      "year": "1934",
+      "doi": "10.1093/biomet/26.4.404",
+      "openalex_id": "W2137591261"
+    },
+    {
+      "ref_id": "ref-5",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "title": "Probability inequalities for sums of bounded random variables",
+      "year": "1963",
+      "doi": "10.1080/01621459.1963.10500830",
+      "openalex_id": "W4233413206"
+    },
+    {
+      "ref_id": "ref-6",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "title": "Bounded-parameter Markov decision processes",
+      "year": "2000",
+      "doi": "10.1016/s0004-3702(00)00047-3",
+      "openalex_id": "W1988217924",
+      "fulltext_source": "openalex"
+    },
+    {
+      "ref_id": "ref-7",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "title": "Robust control of Markov decision processes with uncertain transition matrices",
+      "year": "2005",
+      "doi": "10.1287/opre.1050.0216",
+      "openalex_id": "W1965878388"
+    },
+    {
+      "ref_id": "ref-8",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "title": "Robust dynamic programming",
+      "year": "2005",
+      "doi": "10.1287/moor.1040.0129",
+      "openalex_id": "W2168565265"
+    },
+    {
+      "ref_id": "ref-9",
+      "status": "SKIPPED",
+      "local_pin_verified": true,
+      "matched_source": "zenodo_doi_pin",
+      "title": "ConstellationCore v1.7.0: 13-Pillar Pure-Init Lean 4.37.0 Shared Proof Canon",
+      "year": "2026",
+      "doi": "10.5281/zenodo.25640207",
+      "concept_doi": "10.5281/zenodo.25448872"
+    }
+  ]
+}
