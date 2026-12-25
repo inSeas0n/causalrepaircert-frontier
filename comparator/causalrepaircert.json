@@ -105,6 +105,13 @@
       "leanchecker-paranoid",
       "nanoda_bin"
     ],
+    "kernels_passed": [
+      "con-leche",
+      "con-ron",
+      "lean-kernel-challenge",
+      "leanchecker-paranoid",
+      "nanoda_bin"
+    ],
     "paranoid_theorems_checked": 62,
     "note": "100% Pure-Init Lean 4.37.0 (0 Mathlib, 0 sorryAx, 0 native_decide, 0 grind, 0 Classical.choice, 0 Quot.sound; strictly <= {propext}: 31 zero-axiom [], 31 [propext] across all 62 Challenge.lean pins; 35 [] and 80 [propext] across all 115 audited project public theorems + vendored ConstellationCore v1.7.0 across 7/13 pillars including Pillar 13 RatInterval).",
     "verify_command": "agy-verify publish-audit --repos causalrepaircert-frontier --include-staging --check-staging-meta --paranoid --palomar-ready --pretty"

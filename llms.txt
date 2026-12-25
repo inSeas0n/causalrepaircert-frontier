@@ -1,22 +1,21 @@
-# CausalRepairCert — Pure-Init Lean 4.37.0 Policy-Constrained Causal Repair (`arXiv:2612.00565`)
-> Formal 5-pillar multi-step repair contracts, exact greedy-sorting simplex-box interval-MDP (Pillar 13 RatInterval), selection-valid bounds & Prop. 1 exact edit-distance minimality, Protocol.TransSys runtime enforcement & inherited risk budgets (Thms. 1-3), and 8/8 constructive BugCert disproofs (W1-W8) for Singh et al. (`arXiv:2612.00565`, 2026-11-30), consuming verbatim ConstellationCore v1.7.0 across 7/13 pillars (49 canon refs, 0 duplicates).
-> Author: Jordan D. Endres (Independent Researcher, Madison, WI, ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon (XHigh). Independent research; not affiliated with paper authors, Google/DeepMind/Alphabet, or Springer Nature.
-> Shared Canon: ConstellationCore v1.7.0 (https://doi.org/10.5281/zenodo.25640207 | Concept: https://doi.org/10.5281/zenodo.25448872)
+# CausalRepairCert — Pure-Init Lean 4.37.0 Causal Repair (`arXiv:2612.00565`)
+> Formal 5-pillar repair contracts, exact greedy-sorting simplex-box interval-MDP (Pillar 13 `RatInterval`), selection-valid bounds & Prop. 1 edit-distance minimality, `Protocol.TransSys` runtime enforcement & inherited risk budgets (Thms. 1-3), and 8/8 `BugCert` disproofs (`W1-W8`) for Singh et al. (`arXiv:2612.00565`), consuming `ConstellationCore v1.7.0` across 7/13 pillars (49 canon refs, 0 duplicates).
+> Author: Jordan D. Endres (Madison, WI; ORCID 0009-0007-1081-324X; https://jordanendres.com). AI: Gemini 4 Neon (XHigh). Independent research; unaffiliated with paper authors, Google/DeepMind/Alphabet, or Springer Nature.
+> Canon: ConstellationCore v1.7.0 (10.5281/zenodo.25640207 | Concept 25448872)
 
 ## Verified Metrics (0 B GPU)
-- Lean 4.37.0 (`lake_dir = "lean"`): 17 positive modules (16 owned + 1 vendored `ConstellationCoreSingle.lean` v1.7.0, 59/59 jobs, 0 Mathlib, 0 sorry, 0 native_decide)
-- Theorems: 115 audited project-owned public theorems (35 `[]`, 80 `[propext]`, 0 Classical.choice, 0 Quot.sound)
-- Palomar `lean/Challenge.lean`: 28 `example`s, 62 `#guard_msgs` pins (31 `[]`, 31 `[propext]`)
-- BugCert & Neg Controls: 8/8 constructive BugCert disproofs (W1-W8 + inverted-interval refusal, 0 axioms) + 8/8 lowercase `lean/neg/neg_01..08.lean` genuine kernel refutations (`rc = 1`)
-- Golden parity: 144/144 Lean-emitted vectors vs stdlib `fractions.Fraction` (600 scalar checks, `r = 1.0`, `0.0` drift, `PASS_EXACT_PARITY`, full deserialized `F6` inputs, incl. Fig. 1 `0.12` vs `0.024`)
-- Anti-Goodhart Dual TCB (25 owned / 26 total files): Tier-1 35 LOC (`0.4610% <= 5.00%` of 7,592 owned LOC) + Tier-2 344 + Proofs 4,328 + Host 2,885 = 7,592; + 4,806 vendor excluded = 12,398 full (`0.2823%`); 0-LOC delta vs `rc trust-audit boundary` (Lean 9,513, Python 2,885)
-- Reuse Audit: `PIN_VERIFIED` (`v1.7.0`, 49 refs across 7/13 pillars, 0 duplicate candidates)
-- Quality: 20/20 `trust_audit` self-tests; 17/17 pytest; 0 `ruff`, 0 `ty`; Channel-1 read-only audit PASS (5/5 scenarios incl. live RO EV anchor, 0 false certs)
+- Lean 4.37.0 (`lean/`): 17 positive modules (16 owned + vendored canon, 59/59 jobs, 0 Mathlib, 0 sorry, 0 native_decide)
+- Theorems: 115 project-owned public theorems (35 `[]`, 80 `[propext]`, 0 Classical.choice, 0 Quot.sound)
+- Palomar `lean/Challenge.lean`: 28 `example`s, 62 `#guard_msgs` pins (31 `[]`, 31 `[propext]`), 5/5 kernels
+- Adversarial: 8/8 `BugCert` disproofs (`W1-W8`, 0 axioms) + 8/8 lowercase `lean/neg/neg_01..08.lean` refutations (`rc = 1`)
+- Golden parity: 144/144 vectors vs stdlib `Fraction` (600 scalar checks, `r = 1.0`, `0.0` drift, Fig. 1 `0.12` vs `0.024`)
+- Dual TCB: Tier-1 35 / 7,592 owned LOC (`0.4610% <= 5.00%`; + 4,806 vendor = 12,398 full, `0.2823%`; 0-LOC delta vs `rc trust-audit boundary`)
+- Quality: `PIN_VERIFIED` reuse audit; 20/20 `trust_audit` self-tests; 17/17 pytest; 0 `ruff`/`ty`; Channel-1 RO audit PASS (5/5, 0 false certs)
 
-## Key Repo-Relative Files
+## Key Files
 - `lean/Challenge.lean` & `lean/CausalRepairCert/Spec/SecuritySpec.lean`: 62 Palomar pins & 35-LOC Tier-1 spec
-- `lean/CausalRepairCert/Proofs/SimplexBoxMDP.lean`: Arbitrary-n greedy sorting LP optimality over Pillar 13 `RatInterval`
-- `lean/CausalRepairCert/BugInjection/RepairFailureDisproofs.lean`: 8/8 constructive `BugCert` disproofs (`W1-W8`)
-- `python/causal_repair_cert.py` & `python/verify_parity.py`: Stdlib exact rational engine & 144/144 parity verifier
-- `scripts/channel1_connectome_audit.py` & `scripts/verify_all.py`: Read-only audit & deterministic single-entry verifier
-- `docs/REPORT.md`, `docs/TRUSTED_BASE.md`, `comparator.json`, `formalization.yaml`: Technical report, Dual-TCB audit & Palomar v0.4 metadata
+- `lean/CausalRepairCert/Proofs/SimplexBoxMDP.lean`: Arbitrary-n greedy sorting LP optimality over `RatInterval`
+- `lean/CausalRepairCert/BugInjection/RepairFailureDisproofs.lean`: 8/8 `BugCert` disproofs (`W1-W8`)
+- `python/causal_repair_cert.py` & `python/verify_parity.py`: Exact rational engine & 144/144 parity verifier
+- `scripts/channel1_connectome_audit.py` & `scripts/verify_all.py`: RO audit & deterministic verifier
+- `docs/REPORT.md`, `docs/TRUSTED_BASE.md`, `comparator.json`, `formalization.yaml`: Report, Dual-TCB & Palomar metadata
