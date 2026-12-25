@@ -1,6 +1,7 @@
 # CausalRepairCert — Pure-Init Lean 4.37.0 Causal Repair (`arXiv:2612.00565`)
 > Formal 5-pillar repair contracts, exact greedy-sorting simplex-box interval-MDP (Pillar 13 `RatInterval`), selection-valid bounds & Prop. 1 edit-distance minimality, `Protocol.TransSys` runtime enforcement & inherited risk budgets (Thms. 1-3), and 8/8 `BugCert` disproofs (`W1-W8`) for Singh et al. (`arXiv:2612.00565`), consuming `ConstellationCore v1.7.0` across 7/13 pillars (49 canon refs, 0 duplicates).
 > Author: Jordan D. Endres (Madison, WI; ORCID 0009-0007-1081-324X; https://jordanendres.com). AI: Gemini 4 Neon (XHigh). Independent research; unaffiliated with paper authors, Google/DeepMind/Alphabet, or Springer Nature.
+> DOI (v1.0.0): https://doi.org/10.5281/zenodo.25642391 (Concept 25642390)
 > Canon: ConstellationCore v1.7.0 (10.5281/zenodo.25640207 | Concept 25448872)
 
 ## Verified Metrics (0 B GPU)
