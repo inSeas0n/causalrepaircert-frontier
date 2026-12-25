@@ -1,0 +1,26 @@
+name = "CausalRepairCert"
+version = "1.0.0"
+defaultTargets = ["CausalRepairCert", "Challenge", "VerifyAxioms", "emit_golden_vectors"]
+
+moreLeanArgs = ["-DwarningAsError=true", "-Dwarn.sorry=true"]
+
+[[lean_lib]]
+name = "Vendor"
+roots = ["Vendor.ConstellationCoreSingle"]
+
+[[lean_lib]]
+name = "CausalRepairCert"
+roots = ["CausalRepairCert"]
+globs = ["CausalRepairCert", "CausalRepairCert.Spec.+", "CausalRepairCert.Proofs.+", "CausalRepairCert.BugInjection.+", "CausalRepairCert.+"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "VerifyAxioms"
+roots = ["VerifyAxioms"]
+
+[[lean_exe]]
+name = "emit_golden_vectors"
+root = "EmitGoldenVectors"

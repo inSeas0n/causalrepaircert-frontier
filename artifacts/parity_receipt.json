@@ -1,0 +1,39 @@
+{
+  "schema_version": "causalrepaircert.parity.v1",
+  "ok": true,
+  "verdict": "PASS_EXACT_PARITY",
+  "total_vectors": 144,
+  "matched_vectors": 144,
+  "scalar_comparisons": 600,
+  "agreement_rate": 1.0,
+  "pearson_r": 1.0,
+  "max_abs_drift": 0.0,
+  "golden_vectors_sha256": "7763a01468ac4340a227ba512e555823ce19e0beea2e3963ff1969453285b938",
+  "families": {
+    "F1_contract_eligibility": {
+      "total": 24,
+      "matched": 24
+    },
+    "F2_simplex_box_lp": {
+      "total": 24,
+      "matched": 24
+    },
+    "F3_selection_validity": {
+      "total": 24,
+      "matched": 24
+    },
+    "F4_inherited_budgets": {
+      "total": 24,
+      "matched": 24
+    },
+    "F5_runtime_permits": {
+      "total": 24,
+      "matched": 24
+    },
+    "F6_bugcert_w1_w8": {
+      "total": 24,
+      "matched": 24
+    }
+  },
+  "mismatches": []
+}

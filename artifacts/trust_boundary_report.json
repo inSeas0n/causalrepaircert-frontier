@@ -1,0 +1,249 @@
+{
+  "schema_version": "causalrepaircert.dual_tcb.v1",
+  "ok": true,
+  "passed": true,
+  "anti_goodhart_vendor_excluded": true,
+  "max_tier1_ratio": 0.05,
+  "files_scanned_project": 25,
+  "files_scanned_total": 26,
+  "total_lean_loc": 9513,
+  "strata_4_project_owned": {
+    "tier1_spec_loc": 35,
+    "tier2_model_loc": 344,
+    "disjoint_proof_lean_loc": 4328,
+    "safe_host_python_loc": 2885,
+    "total_project_owned_loc": 7592,
+    "tier1_ratio": 0.00461,
+    "tier1_percent": 0.461
+  },
+  "stratum_5_vendored_canon": {
+    "vendored_canon_loc": 4806,
+    "full_repo_loc": 12398,
+    "full_repo_tier1_ratio": 0.002823,
+    "full_repo_tier1_percent": 0.2823
+  },
+  "lean_holes_count": 0,
+  "lean_holes": [],
+  "python_violations_count": 0,
+  "python_violations": [],
+  "per_file": [
+    {
+      "file": "lean/CausalRepairCert/BugInjection/RepairFailureDisproofs.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 266
+    },
+    {
+      "file": "lean/CausalRepairCert/Core.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 378
+    },
+    {
+      "file": "lean/CausalRepairCert/Proofs/Compositional.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 71
+    },
+    {
+      "file": "lean/CausalRepairCert/Proofs/ContractEligibility.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 327
+    },
+    {
+      "file": "lean/CausalRepairCert/Proofs/InheritedBudgets.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 557
+    },
+    {
+      "file": "lean/CausalRepairCert/Proofs/SelectionValidity.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 357
+    },
+    {
+      "file": "lean/CausalRepairCert/Proofs/SimplexBoxMDP.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 1293
+    },
+    {
+      "file": "lean/CausalRepairCert/Spec/ContractEligibility.lean",
+      "stratum": "stratum2_tier2_model",
+      "code_loc": 70
+    },
+    {
+      "file": "lean/CausalRepairCert/Spec/InheritedBudgets.lean",
+      "stratum": "stratum2_tier2_model",
+      "code_loc": 145
+    },
+    {
+      "file": "lean/CausalRepairCert/Spec/SecuritySpec.lean",
+      "stratum": "stratum1_tier1_spec",
+      "code_loc": 35
+    },
+    {
+      "file": "lean/CausalRepairCert/Spec/SelectionValidity.lean",
+      "stratum": "stratum2_tier2_model",
+      "code_loc": 82
+    },
+    {
+      "file": "lean/CausalRepairCert/Spec/SimplexBoxMDP.lean",
+      "stratum": "stratum2_tier2_model",
+      "code_loc": 47
+    },
+    {
+      "file": "lean/CausalRepairCert.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 13
+    },
+    {
+      "file": "lean/Challenge.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 239
+    },
+    {
+      "file": "lean/EmitGoldenVectors.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 711
+    },
+    {
+      "file": "lean/Vendor/ConstellationCoreSingle.lean",
+      "stratum": "stratum5_vendored_canon",
+      "code_loc": 4806
+    },
+    {
+      "file": "lean/VerifyAxioms.lean",
+      "stratum": "stratum3_disjoint_proofs",
+      "code_loc": 116
+    },
+    {
+      "file": "python/__init__.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 0
+    },
+    {
+      "file": "python/causal_repair_cert.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 618
+    },
+    {
+      "file": "python/verify_parity.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 308
+    },
+    {
+      "file": "scripts/build_comparator.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 94
+    },
+    {
+      "file": "scripts/channel1_connectome_audit.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 663
+    },
+    {
+      "file": "scripts/trust_audit.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 461
+    },
+    {
+      "file": "scripts/verify_all.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 302
+    },
+    {
+      "file": "tests/test_causal_repair_cert.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 216
+    },
+    {
+      "file": "tests/test_red_team_and_governance.py",
+      "stratum": "stratum4_safe_host",
+      "code_loc": 223
+    }
+  ],
+  "self_test": {
+    "ok": true,
+    "anti_goodhart_vendor_excluded": true,
+    "total_cases": 20,
+    "passed_cases": 20,
+    "cases": [
+      {
+        "name": "anti_goodhart_vendor_excluded",
+        "passed": true
+      },
+      {
+        "name": "reject_lean_sorry_after_string_double_dash",
+        "passed": true
+      },
+      {
+        "name": "reject_lean_sorry_after_quote_char_literal",
+        "passed": true
+      },
+      {
+        "name": "reject_lean_hole_after_primed_ident",
+        "passed": true
+      },
+      {
+        "name": "reject_lean_axiom_decl",
+        "passed": true
+      },
+      {
+        "name": "reject_lean_unsafe_def",
+        "passed": true
+      },
+      {
+        "name": "reject_lean_opaque_def",
+        "passed": true
+      },
+      {
+        "name": "reject_lean_partial_def",
+        "passed": true
+      },
+      {
+        "name": "reject_lean_extern_attr",
+        "passed": true
+      },
+      {
+        "name": "reject_lean_csimp_attr",
+        "passed": true
+      },
+      {
+        "name": "reject_python_ast_eval_after_string_literal",
+        "passed": true
+      },
+      {
+        "name": "accept_benign_python_string_and_re_compile",
+        "passed": true
+      },
+      {
+        "name": "reject_python_bare_eval_alias",
+        "passed": true
+      },
+      {
+        "name": "reject_python_compile_builtin",
+        "passed": true
+      },
+      {
+        "name": "reject_python_importlib_import",
+        "passed": true
+      },
+      {
+        "name": "reject_python_pickle_and_marshal",
+        "passed": true
+      },
+      {
+        "name": "reject_python_ctypes_import",
+        "passed": true
+      },
+      {
+        "name": "reject_python_aliased_os_system",
+        "passed": true
+      },
+      {
+        "name": "reject_python_getattr_dangerous",
+        "passed": true
+      },
+      {
+        "name": "reject_python_shell_truthy_or_var",
+        "passed": true
+      }
+    ]
+  }
+}

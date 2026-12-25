@@ -1,0 +1,148 @@
+{
+  "schema_version": "causalrepaircert.verify_all.v1",
+  "ok": true,
+  "verdict": "PASS_ALL_VERIFIED",
+  "gpu_vram_mib": 0,
+  "lean": {
+    "ok": true,
+    "lake_build_rc": 0,
+    "verify_axioms_rc": 0,
+    "challenge_rc": 0,
+    "emit_stdout_matches_disk": true,
+    "verify_axioms_pins": {
+      "zero_axiom": 35,
+      "propext_only": 80,
+      "total": 115
+    },
+    "challenge_pins": {
+      "examples": 28,
+      "zero_axiom": 31,
+      "propext_only": 31,
+      "total": 62
+    },
+    "neg_controls_total": 8,
+    "neg_controls_genuine_refuted": 8,
+    "neg_controls": [
+      {
+        "file": "neg_01_single_call_approval_claimed_safe.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_02_budget_reset_claimed_safe.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_03_plugin_false_cert_claimed_safe.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_04_unmediated_bypass_claimed_safe.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_05_policy_branch_leak_claimed_safe.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_06_simplex_box_sum_violation_claimed_safe.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_07_swapped_plan_claimed_safe.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      },
+      {
+        "file": "neg_08_unsorted_interval_claimed_safe.lean",
+        "rc": 1,
+        "genuine_refutation": true
+      }
+    ]
+  },
+  "golden_parity": {
+    "schema_version": "causalrepaircert.parity.v1",
+    "ok": true,
+    "verdict": "PASS_EXACT_PARITY",
+    "total_vectors": 144,
+    "matched_vectors": 144,
+    "scalar_comparisons": 600,
+    "agreement_rate": 1.0,
+    "pearson_r": 1.0,
+    "max_abs_drift": 0.0,
+    "golden_vectors_sha256": "7763a01468ac4340a227ba512e555823ce19e0beea2e3963ff1969453285b938",
+    "families": {
+      "F1_contract_eligibility": {
+        "total": 24,
+        "matched": 24
+      },
+      "F2_simplex_box_lp": {
+        "total": 24,
+        "matched": 24
+      },
+      "F3_selection_validity": {
+        "total": 24,
+        "matched": 24
+      },
+      "F4_inherited_budgets": {
+        "total": 24,
+        "matched": 24
+      },
+      "F5_runtime_permits": {
+        "total": 24,
+        "matched": 24
+      },
+      "F6_bugcert_w1_w8": {
+        "total": 24,
+        "matched": 24
+      }
+    },
+    "mismatches": []
+  },
+  "dual_tcb": {
+    "ok": true,
+    "anti_goodhart_vendor_excluded": true,
+    "strata_4_project_owned": {
+      "tier1_spec_loc": 35,
+      "tier2_model_loc": 344,
+      "disjoint_proof_lean_loc": 4328,
+      "safe_host_python_loc": 2885,
+      "total_project_owned_loc": 7592,
+      "tier1_ratio": 0.00461,
+      "tier1_percent": 0.461
+    },
+    "stratum_5_vendored_canon": {
+      "vendored_canon_loc": 4806,
+      "full_repo_loc": 12398,
+      "full_repo_tier1_ratio": 0.002823,
+      "full_repo_tier1_percent": 0.2823
+    },
+    "self_test_passed": 20,
+    "self_test_total": 20
+  },
+  "comparator_and_pin": {
+    "ok": true,
+    "core_pin_verified": true,
+    "comparator_mirror_equal": true,
+    "comparator_hash_recomputed_match": true,
+    "comparator_keyset_exact": true,
+    "comparator_hash": "db4dab967b03982483ac2a49cd981a4990591d9e3c2006d2043d51558378bf1a",
+    "comparator_files_checked": 20,
+    "comparator_sha_mismatches": [],
+    "sha256sums_verified": true,
+    "sha256sums_entries": 66,
+    "sha256sums_mismatches": [],
+    "sha256sums_missing_required": []
+  },
+  "channel1_ci_fixture": {
+    "ok": true,
+    "verdict": "PASS_CHANNEL1_CAUSAL_REPAIR_AUDIT",
+    "scenarios_evaluated": 5,
+    "false_certifications": 0
+  }
+}

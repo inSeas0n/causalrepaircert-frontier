@@ -1,0 +1,49 @@
+{
+  "title": "CausalRepairCert: Pure-Init Lean 4.37.0 Policy-Constrained Causal Repair for Tool-Using Agents (arXiv:2612.00565)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-25",
+  "creators": [
+    {
+      "name": "Endres, Jordan D.",
+      "orcid": "0009-0007-1081-324X"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "description": "<p>Pure-<code>Init</code> Lean 4 (v4.37.0, 0 Mathlib, 0 <code>sorry</code>, 0 <code>native_decide</code>, 0 <code>Classical.choice</code>, 0 <code>Quot.sound</code>) formal verification and stdlib-only exact rational Python suite grounded in Vikash Singh, Debargha Ganguly, Weicong Chen, Aman Goel, Yanyan Zhang, Mohsen Hariri et al. (<code>arXiv:2612.00565</code>, 2026-11-30), <em>Policy-Constrained Causal Repair for Tool-Using Agents</em>. Consuming verbatim vendored <code>ConstellationCore v1.7.0</code> (Version DOI <code>10.5281/zenodo.25640207</code>, Concept DOI <code>10.5281/zenodo.25448872</code>) across <strong>7/13 pillars</strong> (<code>RatInterval</code> Pillar 13 flagship, <code>RatQ</code>, <code>Protocol</code>, <code>LinAlg</code>, <code>CertComb</code>, <code>WireJson</code>, <code>BugCert</code>; 49 canon refs, 0 duplicates), <code>CausalRepairCert</code> certifies multi-step decision-tree contracts and longitudinal g-formula causal risk (Theorem 1 &amp; Figure 1 payment-timeout <code>0.12</code> vs. <code>0.024</code>), arbitrary-dimension exact greedy-sorting LP over simplex-box <code>RatInterval</code> uncertainty sets (Eqs. 3–4), backward-induction selection-valid intervals and Proposition 1 exact edit-distance minimality (Theorem 2), <code>ConstellationCore.Protocol.TransSys</code> runtime enforcement, committed contracts, and recursively feasible inherited risk budgets with unconditional bound <code>(1 - beta) * delta + beta</code> (Theorem 3), and 8/8 constructive <code>BugCert</code> adversarial disproofs (<code>W1–W8</code>).</p><p>Across 17 positive Pure-<code>Init</code> Lean modules under <code>lean/</code> (16 owned + 1 verbatim vendored <code>ConstellationCoreSingle.lean</code>, 59/59 Lake jobs), the suite proves <strong>115</strong> audited project-owned public theorems (<strong>35</strong> zero-axiom <code>[]</code>, <strong>80</strong> <code>[propext]</code>), pins <strong>62</strong> domain theorems with <strong>28</strong> anonymous headline examples in <code>lean/Challenge.lean</code>, refutes <strong>8/8</strong> lowercase negative controls under <code>lean/neg/</code>, verifies <strong>144/144</strong> Lean-emitted exact rational golden vectors bit-for-bit against pure-Python <code>fractions.Fraction</code> (600 scalar comparisons, <code>r = 1.0</code>, <code>0.0</code> drift), passes a strictly read-only Channel-1 Connectome audit (<code>?mode=ro</code>, 5 scenarios, <code>0</code> external writes, <code>0 B</code> GPU), and achieves an Anti-Goodhart Dual-TCB Tier-1 boundary of <strong>0.4610%</strong> (35 / 7,592 project-owned LOC ex-vendor; 0-LOC delta vs. <code>rc trust-audit boundary</code> on both Lean 9,513 and Python 2,885; 12,398 full-repo LOC).</p><p><strong>Attribution &amp; Non-Affiliation:</strong> Independent personal research by Jordan D. Endres (ORCID 0009-0007-1081-324X) with AI assistance from Gemini 4 Neon (XHigh); all proofs, parity checks, and audits were independently machine-verified. Not affiliated with, endorsed by, or sponsored by the paper authors, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Code is licensed MIT, data/receipts CC0-1.0, and documentation CC-BY-4.0.</p>",
+  "keywords": [
+    "causal repair",
+    "tool-using agents",
+    "interval MDP",
+    "simplex-box optimization",
+    "selection-valid inference",
+    "inherited risk budgets",
+    "Lean 4",
+    "formal verification",
+    "ConstellationCore",
+    "Palomar"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://jordanendres.com",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25640207",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25448872",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2612.00565",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "schema_version": "causalrepaircert.channel1_audit.v1",
+  "ok": true,
+  "verdict": "PASS_CHANNEL1_CAUSAL_REPAIR_AUDIT",
+  "read_only": true,
+  "zero_external_writes": true,
+  "gpu_vram_mib": 0,
+  "telemetry_anchor": {
+    "source_mode": "local_connectome_ev_sqlite_ro",
+    "uri_mode": "ro",
+    "rows_resolved": 75,
+    "empirical_fail_rate_num": 13,
+    "empirical_fail_rate_den": 75,
+    "anchor_sha256": "9f837ffec2ab2a8867ca7f85ac0c38406554df077951d9036b8fb0459e081c21"
+  },
+  "unconditional_ceiling_beta005_delta005": [
+    39,
+    400
+  ],
+  "scenarios_evaluated": 5,
+  "false_certifications": 0,
+  "scenarios": [
+    {
+      "scenario_id": "S1_payment_timeout_idempotency",
+      "r_limit": [
+        1,
+        20
+      ],
+      "n_draws_per_input": 1000,
+      "naive_true_risk": [
+        3,
+        25
+      ],
+      "verify_true_risk": [
+        3,
+        125
+      ],
+      "naive_interval": [
+        [
+          1177727,
+          12500000
+        ],
+        [
+          7503973,
+          50000000
+        ]
+      ],
+      "verify_interval": [
+        [
+          493467613,
+          31250000000
+        ],
+        [
+          8832176221,
+          250000000000
+        ]
+      ],
+      "naive_verdict": "exceeds",
+      "verify_verdict": "certified",
+      "selected_contract_id": 2,
+      "exact_edit_minimal": true,
+      "plans_feasible": true,
+      "trees_eligible": true,
+      "single_call_approval_violates": true,
+      "certified_true_risk_le_limit": true
+    },
+    {
+      "scenario_id": "S2_connectome_mcp_write_timeout",
+      "r_limit": [
+        1,
+        20
+      ],
+      "n_draws_per_input": 1000,
+      "naive_true_risk": [
+        1,
+        2
+      ],
+      "verify_true_risk": [
+        3,
+        200
+      ],
+      "naive_interval": [
+        [
+          23,
+          50
+        ],
+        [
+          27,
+          50
+        ]
+      ],
+      "verify_interval": [
+        [
+          4163,
+          500000
+        ],
+        [
+          12501,
+          500000
+        ]
+      ],
+      "naive_verdict": "exceeds",
+      "verify_verdict": "certified",
+      "selected_contract_id": 2,
+      "exact_edit_minimal": true,
+      "plans_feasible": true,
+      "single_call_approval_violates": true,
+      "certified_true_risk_le_limit": true
+    },
+    {
+      "scenario_id": "S3_connectome_inherited_budget_vs_reset",
+      "r_limit": [
+        7,
+        100
+      ],
+      "inherited_tree_feasible": true,
+      "budget_reset_tree_feasible": false,
+      "rare_branch_local_budget": [
+        1,
+        5
+      ],
+      "rare_branch_exceeds_parent_limit": true,
+      "reset_2step_cum_risk": [
+        1351,
+        10000
+      ],
+      "reset_violates_limit": true
+    },
+    {
+      "scenario_id": "S4_connectome_unsampled_cold_start_fail_closed",
+      "r_limit": [
+        1,
+        20
+      ],
+      "interval": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "verdict": "unresolved",
+      "false_certification_prevented": true
+    },
+    {
+      "scenario_id": "S5_connectome_ev_telemetry_anchor",
+      "anchor_source_mode": "local_connectome_ev_sqlite_ro",
+      "anchor_counts": [
+        13,
+        75
+      ],
+      "r_limit": [
+        1,
+        20
+      ],
+      "empirical_blind_risk": [
+        13,
+        75
+      ],
+      "empirical_verify_risk": [
+        13,
+        1500
+      ],
+      "blind_interval": [
+        [
+          799,
+          10000
+        ],
+        [
+          3077,
+          10000
+        ]
+      ],
+      "verify_interval": [
+        [
+          274057,
+          100000000
+        ],
+        [
+          2150823,
+          100000000
+        ]
+      ],
+      "blind_verdict": "exceeds",
+      "verify_verdict": "certified",
+      "plans_feasible": true,
+      "blind_encloses_empirical": true,
+      "verify_encloses_empirical": true,
+      "zero_false_certification": true
+    }
+  ]
+}
